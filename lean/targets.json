@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "c739ac28c9923a503a3407fca7acbcf1a8702078ac32ac1e5837c11e9a6ef8ea",
-      "source": {
-        "revision": "7d0b78fe4122cb1a5be7fc759cf581d92b02f864",
-        "path": "README.md",
-        "sha256": "3de60fbf739bf9ae75edb2ca654c896d0ee7360e8886109e378687012e0dfbb4",
-        "authors": [
-          "Peer Stelldinger",
-          "Anna Kathrin Holtwiesche"
-        ],
-        "locator": "OEIS A401045, revision thirty eight, line nine, divisibility by three and comparison with twin primes.",
-        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche make this comparison in A401045. The twin prime roots occur in Vladimir Joseph Stephan Orlovsky’s A152786. Its formula for multiples of six credits Zak Seidov and R. J. Mathar."
-      },
       "reading": {
         "en": {
           "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Define $T$ by the same rule with gap $2$, so $k\\in T$ when $k^2=q+(q+2)$ for primes $q,q+2$. No member of $R$ is divisible by $3$. Every member of $T$ is divisible by $3$. Thus $R\\cap T=\\varnothing$.",
@@ -36,7 +23,44 @@
           "title": "相差二与相差六的两类素数对之和能否为同一个平方数？",
           "value": "除了两集合不相交，还要分别确定各自关于三的整除性质。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Four belongs to the first set and six belongs to the second. Prime pairs involving three are allowed in the definitions.",
+        "correspondence": {
+          "conclusion": "The two divisibility assertions and empty intersection.",
+          "correspondence": "The two existential predicates use separate witnesses. The final universal statement excludes any shared root. Four belongs to the first set and six belongs to the second. Prime pairs involving three are allowed in the definitions.",
+          "definitions": "Use positive integer roots. The two primes may have other primes between them.",
+          "hypotheses": "All natural roots for both gaps.",
+          "reviewer": "site-review-BKbT3MH0iSADEecPQuLL9HHIBlF9v9ngsl4pFiVeyPo",
+          "scope": "Four belongs to the first set and six belongs to the second. Prime pairs involving three are allowed in the definitions.",
+          "source_statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Define $T$ by the same rule with gap $2$, so $k\\in T$ when $k^2=q+(q+2)$ for primes $q,q+2$. No member of $R$ is divisible by $3$. Every member of $T$ is divisible by $3$. Thus $R\\cap T=\\varnothing$."
+        },
+        "dependencies": "Natural numbers and primes. Additional definitions as stated in the file. The conditional item uses polynomial evaluation, residues, real logarithms and limits.",
+        "domains": "Use positive integer roots. The two primes may have other primes between them.",
+        "evidence": {
+          "audit_sha256": "219c59e8de25d3b7d97a871d8abf6c92edddb91ca617ab80b39621dea97ea93c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "78e17c1451b5e17fff450e98c16f039373dd14eb7b7f57f0bbd016c23da7884b"
+        },
+        "nonvacuity": "The primes five and eleven give root four. The next pair is forty seven and fifty three.",
+        "preparer": "site-publication-7d0b78fe4122cb1a5be7fc759cf581d92b02f864",
+        "reviewer": "site-review-BKbT3MH0iSADEecPQuLL9HHIBlF9v9ngsl4pFiVeyPo",
+        "source_sha256": "3de60fbf739bf9ae75edb2ca654c896d0ee7360e8886109e378687012e0dfbb4",
+        "target_digest": "c739ac28c9923a503a3407fca7acbcf1a8702078ac32ac1e5837c11e9a6ef8ea"
+      },
+      "source": {
+        "authors": [
+          "Peer Stelldinger",
+          "Anna Kathrin Holtwiesche"
+        ],
+        "locator": "OEIS A401045, revision thirty eight, line nine, divisibility by three and comparison with twin primes.",
+        "path": "README.md",
+        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche make this comparison in A401045. The twin prime roots occur in Vladimir Joseph Stephan Orlovsky’s A152786. Its formula for multiples of six credits Zak Seidov and R. J. Mathar.",
+        "revision": "7d0b78fe4122cb1a5be7fc759cf581d92b02f864",
+        "sha256": "3de60fbf739bf9ae75edb2ca654c896d0ee7360e8886109e378687012e0dfbb4"
+      },
+      "state": "ready",
+      "target_digest": "c739ac28c9923a503a3407fca7acbcf1a8702078ac32ac1e5837c11e9a6ef8ea"
     }
   }
 }
