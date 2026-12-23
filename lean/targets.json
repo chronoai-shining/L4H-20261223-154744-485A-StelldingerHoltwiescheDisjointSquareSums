@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-154744-485A-StelldingerHoltwiescheDisjointSquareSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c739ac28c9923a503a3407fca7acbcf1a8702078ac32ac1e5837c11e9a6ef8ea",
+      "source": {
+        "revision": "7d0b78fe4122cb1a5be7fc759cf581d92b02f864",
+        "path": "README.md",
+        "sha256": "3de60fbf739bf9ae75edb2ca654c896d0ee7360e8886109e378687012e0dfbb4",
+        "authors": [
+          "Peer Stelldinger",
+          "Anna Kathrin Holtwiesche"
+        ],
+        "locator": "OEIS A401045, revision thirty eight, line nine, divisibility by three and comparison with twin primes.",
+        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche make this comparison in A401045. The twin prime roots occur in Vladimir Joseph Stephan Orlovsky’s A152786. Its formula for multiples of six credits Zak Seidov and R. J. Mathar."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. Define $T$ by the same rule with gap $2$, so $k\\in T$ when $k^2=q+(q+2)$ for primes $q,q+2$. No member of $R$ is divisible by $3$. Every member of $T$ is divisible by $3$. Thus $R\\cap T=\\varnothing$.",
+          "title": "Comparing square sums of prime pairs at gaps two and six",
+          "value": "The comparison retains both divisibility statements as well as disjointness."
+        },
+        "zh": {
+          "statement": "设 $R$ 为所有能使 $k^2=p+(p+6)$ 成立的正整数 $k$ 组成的集合，其中 $p$ 和 $p+6$ 都是素数。另设 $T$ 为所有满足 $k^2=q+(q+2)$ 的正整数 $k$ 组成的集合，其中 $q$ 和 $q+2$ 均为素数。$R$ 中没有元素能被 $3$ 整除，$T$ 中每个元素都能被 $3$ 整除。因此 $R\\cap T=\\varnothing$。",
+          "title": "相差二与相差六的两类素数对之和能否为同一个平方数？",
+          "value": "除了两集合不相交，还要分别确定各自关于三的整除性质。"
+        }
+      }
+    }
+  }
 }
